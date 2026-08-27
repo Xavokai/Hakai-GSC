@@ -1,6 +1,6 @@
 # Hakai-GSC
 
-
+Project due to release christmas of 2026
 ### info
 
 only currently contains just the built versions at the moment, please dont modify or edit without permission,
