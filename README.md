@@ -15,10 +15,7 @@ press the CODE button and press download ZIP, its not that hard
 ---
 ## ISSUES + OTHER INFO (will be edited many times btw)
 
-Giving "WAVE GUN" causes crash - looking into this 
-
-Some weapons cannot be upgraded, will be fixed soon
-
+[Change LOGS here](https://github.com/Xavokai/Hakai-GSC/blob/main/CHANGES.md)
 
 Some options on both versions may not work as intended and or could cause crashes.
 
